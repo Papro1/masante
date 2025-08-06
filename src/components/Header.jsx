@@ -15,7 +15,7 @@ export default function Header() {
             alt="Logo Ma Santé"
             className="h-12 w-12 object-contain"
           />
-          <span className="text-xl font-bold text-blue-700">Ma Santé</span>
+          <span className="text-xl font-bold text-blue-700">MaSanté</span>
         </div>
 
         {/* Desktop Menu */}
